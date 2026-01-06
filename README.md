@@ -18,6 +18,20 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Coalition Patient Data API
+
+This project fetches patient data from the Coalition Technologies Patient Data API via a server-side proxy route:
+
+- `GET /api/patients` → fetches from the Coalition API and returns normalized patient data used by the UI.
+
+### Environment variables
+
+Create your own environment file locally (example values are in `ENV.example.txt`):
+
+- `COALITION_API_URL`
+- `COALITION_API_USERNAME`
+- `COALITION_API_PASSWORD`
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
